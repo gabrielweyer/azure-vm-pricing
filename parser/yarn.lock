@@ -1346,6 +1346,9 @@ __metadata:
     typescript: "npm:5.9.3"
     vite: "npm:8.3.6"
     vitest: "npm:5.1.0"
+  dependenciesMeta:
+    puppeteer:
+      built: true
   languageName: unknown
   linkType: soft
 
