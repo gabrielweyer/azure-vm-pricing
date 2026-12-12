@@ -18,7 +18,7 @@
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
     <GlobalPackageReference Include="Meziantou.Analyzer" Version="3.0.354" />
     <GlobalPackageReference Include="AsyncFixer" Version="2.1.0" />
-    <GlobalPackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1" />
+    <GlobalPackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4" />
   </ItemGroup>
   <PropertyGroup>
     <EnableNETAnalyzers>true</EnableNETAnalyzers>
